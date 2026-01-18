@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>E-Kshetra2.0 UID SLOTING</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>🎮 E-Kshetra2.0 UID SLOTING</h2>
+
+  <form id="regForm">
+
+    <input type="text" id="name" placeholder="Your Name" required>
+
+    <input type="text"
+           id="slotCode"
+           placeholder="Slot Code (e.g. FFSQ-S1T4)"
+           required>
+
+    <select id="game" required>
+      <option value="">Select Game</option>
+      <option>Free Fire</option>
+      <option>BGMI</option>
+      <option>eFootball</option>
+      <option>Clash Royale</option>
+    </select>
+
+    <select id="mode" onchange="handleMode()" required>
+      <option value="">Team Mode</option>
+      <option value="Solo">Solo</option>
+      <option value="Duo">Duo</option>
+      <option value="Squad">Squad</option>
+    </select>
+
+    <input type="text" id="p1" placeholder="Player 1 UID" required>
+    <input type="text" id="p2" placeholder="Player 2 UID" class="hide">
+    <input type="text" id="p3" placeholder="Player 3 UID" class="hide">
+    <input type="text" id="p4" placeholder="Player 4 UID" class="hide">
+
+    <button type="submit">Submit</button>
+    <p id="msg"></p>
+
+  </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
